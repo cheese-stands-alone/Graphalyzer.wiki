@@ -10,7 +10,7 @@
     "request":"Type of request from client, or response from server",
     "status":"Status of request result. Either success, %done, error, or initrequest",
     "error":"Error message if status is error, null otherwise",
-    "payload":"Message payload or null",
+    "payload":"Message payload in json format or null",
     "message":"Optional message"
 }
 ```
