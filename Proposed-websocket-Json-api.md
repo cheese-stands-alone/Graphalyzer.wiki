@@ -1,4 +1,4 @@
-# Proposed json messageing api
+# Proposed json messaging api
 * No caps except in error, or message field.
 * More rules
 
