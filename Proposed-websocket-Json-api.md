@@ -47,5 +47,7 @@ Server:
 Samples:
 
 [Get ID](http://pastebin.com/91XSGbyy)
+
 [Let list of graphs](http://pastebin.com/EqL39fZZ)
+
 [Get graph by name](http://pastebin.com/qntSWV0e)
