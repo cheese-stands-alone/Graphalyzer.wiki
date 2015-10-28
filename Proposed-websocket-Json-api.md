@@ -44,4 +44,6 @@ Server:
     "message":"Sending new ID"
 }
 ```
+Samples:
 
+[Get ID](http://pastebin.com/91XSGbyy)
